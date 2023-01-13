@@ -76,7 +76,7 @@ $ exit
 `sudo ros install -c cloud-config.yml -d /dev/sda`
 Do not reboot the VM
 
-5. Dismount the rancher.iso on the rancher VM from the Virtualbox and reboot the VM
+5. Unmount the rancher.iso on the rancher VM from the Virtualbox and reboot the VM
 
 6. SSH into the rancher VM
 `ssh rancher@<IP_OF_MACHINE>`
