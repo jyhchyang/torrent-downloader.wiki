@@ -83,10 +83,16 @@ Do not reboot the VM
 
 ## Make permanent on the startup script
 
+1. Run the Linux Dash container in System Docker as above
 
-1. Create the `/opt/rancher/bin/start.sh` script, and add the Docker start line to launch the Docker at each startup.
+2. Create the `/opt/rancher/bin/start.sh` script, and add the Docker start line to launch the Docker at each startup.
 ```
 $ sudo mkdir -p /opt/rancher/bin
 $ echo "sudo system-docker start busydash" | sudo tee -a /opt/rancher/bin/start.sh
 $ sudo chmod 755 /opt/rancher/bin/start.sh
 ```
+3. Reboot the VM
+`$ sudo shutdown -r now`
+
+4. Verify the linux-dash using `http://<IP_OF_MACHINE>`
+
