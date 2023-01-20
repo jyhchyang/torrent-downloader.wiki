@@ -58,6 +58,8 @@ By default, Rancher OS won’t let you login using password. When using the nati
 > e. This will created a hidden directory called .ssh that contains both your public (id_rsa.pub) and private (id_rsa.) key files. <br>
 
 2. Create `cloud-config.yml`
+A [cloud-config](https://rancher.com/docs/os/v1.2/en/configuration/) file can be used to provide configuration when first booting RancherOS.
+
 ```
 #cloud-config
   
