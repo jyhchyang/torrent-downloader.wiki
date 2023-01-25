@@ -96,5 +96,13 @@ $ sudo chmod 755 /opt/rancher/bin/start.sh
 3. Reboot the VM
 `$ sudo shutdown -r now`
 
-4. Verify the linux-dash using `http://<IP_OF_MACHINE>`
+4. Verify the linux-dash using `http://<IP_of_machine>`
 
+5. If you want to see what services are available, just run: `sudo ros service list`
+
+6. Run the internal rancher-server service: 
+```
+sudo ros service enable rancher-server
+sudo ros service up rancher-server
+```
+7. Goto `http://<IP_of_machine>:8080
